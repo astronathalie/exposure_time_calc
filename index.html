@@ -272,7 +272,7 @@ body{
     <div class="section-label">Filter</div>
     <div class="filter-row">
       <button class="filter-btn active" data-filter="g" onclick="setFilter('g')">
-        <span class="filter-letter">g</span><span class="filter-zp">ZP 22.3</span>
+        <span class="filter-letter">g</span><span class="filter-zp">ZP 22.9</span>
       </button>
       <button class="filter-btn" data-filter="r" onclick="setFilter('r')">
         <span class="filter-letter">r</span><span class="filter-zp">ZP 22.2</span>
@@ -535,7 +535,7 @@ body{
 // These ZPs aren't used directly for broadband-mag input mode, but they're kept
 // for sky-background scaling and for documentation.
 const FILTERS = {
-  g:    { zp: 22.3, sky_dark: 22.0, color_offset: -0.2, k_ext: 0.17, narrowband: false },
+  g:    { zp: 22.9, sky_dark: 22.0, color_offset: -0.2, k_ext: 0.17, narrowband: false },
   r:    { zp: 22.2, sky_dark: 21.0, color_offset:  0.1, k_ext: 0.10, narrowband: false },
   i:    { zp: 21.2, sky_dark: 20.0, color_offset:  0.4, k_ext: 0.07, narrowband: false },
   // Narrowband: 3 nm bandwidth assumed
